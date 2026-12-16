@@ -1,6 +1,6 @@
 {
   "name": "gfm-test-suite",
-  "version": "0.0.2",
+  "version": "0.0.3",
   "description": "GitHub Flavored Markdown Test Suite.",
   "homepage": "https://github.com/fisker/gfm-test-suite#readme",
   "bugs": {
